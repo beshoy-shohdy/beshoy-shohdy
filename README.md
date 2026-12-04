@@ -1,251 +1,154 @@
-# Hi, I'm Beshoy Shohdy 👋
+# Hi, I'm Beshoy Shohdy Aziz 👋
 
-### AI & Machine Learning Engineer | Data Scientist | Computer Science Student
+### AI / Machine Learning Engineer | Data Science | Data Engineering
 
-I'm a **Computer Science student at Ain Shams University** with a strong focus on **Artificial Intelligence, Machine Learning, and Data Science**.
+I'm a Computer Science student at **Ain Shams University** with a strong interest in building intelligent, data-driven applications. My experience spans Machine Learning, Deep Learning, Computer Vision, Generative AI, and Data Engineering.
 
-I enjoy building practical solutions across the full data and AI workflow — from **data collection and preprocessing** to **model development, evaluation, deployment, and automation**.
+I enjoy turning ideas and raw data into practical solutions — from developing predictive models and computer vision systems to building automated ETL pipelines and deploying AI applications.
 
-Currently, I'm developing my AI/ML skills through hands-on training and projects, while building a strong foundation in **Data Engineering**.
-
----
-
-## 🧠 About Me
-
-* 🎓 Computer Science Student at **Ain Shams University**
-* 🤖 Focused on **Machine Learning, Deep Learning & Generative AI**
-* 📊 Interested in **Data Science & Data Analytics**
-* 🔧 Strong foundation in **Data Engineering & ETL**
-* 🚀 Currently training as an **AI Engineering Trainee at Samsung Innovation Campus**
-* 📚 Continuously learning and building real-world projects
-* 💡 Interested in turning data into intelligent, practical solutions
+Currently focused on expanding my expertise in **AI Engineering, LLM applications, MLOps, and end-to-end machine learning systems**.
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Areas of Interest
 
-### 🤖 AI & Machine Learning
+- **Machine Learning & Deep Learning:** Predictive modeling, classification, feature engineering, neural networks, and transfer learning.
+- **Computer Vision:** Image classification, CNNs, and medical imaging applications.
+- **Generative AI & NLP:** LLM integration, RAG, embeddings, prompt engineering, and fine-tuning.
+- **Data Engineering:** ETL pipelines, data warehousing, distributed processing, and workflow orchestration.
+- **MLOps & Deployment:** Experiment tracking, model serving, and deploying machine learning applications.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)
+## 🛠️ Technical Skills
 
-**Machine Learning:**
-Regression · Classification · KNN · SVM · Decision Trees · Random Forest · Clustering · PCA
+**Programming Languages**
+- Python, C++, Java, SQL
 
-**Deep Learning:**
-Neural Networks · CNN · RNN
+**Machine Learning**
+- Scikit-learn, Regression, Classification, Clustering, Random Forest, XGBoost, SVM, PCA, Feature Engineering
 
-**Generative AI:**
-NLP · LLMs · RAG · Fine-tuning · Prompt Engineering · Agentic AI
+**Deep Learning & Computer Vision**
+- TensorFlow, Keras, CNNs, RNNs, Transfer Learning, EfficientNet
 
----
+**Generative AI & NLP**
+- NLP, LLM Integration, RAG, Prompt Engineering, Embeddings, Fine-Tuning
 
-### 📊 Data Science & Analytics
+**Data Analysis**
+- Pandas, NumPy, Exploratory Data Analysis, Statistical Analysis, Data Visualization
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
+**Data Engineering**
+- PySpark, SQL Server, SSIS, Apache Airflow, dbt, ETL, Data Warehousing, Azure Data Lake Storage
 
-**Data Science:**
-Pandas · NumPy · EDA · Data Cleaning · Statistics · Probability · Linear Algebra
+**MLOps & Deployment**
+- MLflow, Docker, Flask, Streamlit, Gradio, REST APIs
 
-**Visualization:**
-Matplotlib · Seaborn · Power BI · Tableau · DAX
+**Tools & Automation**
+- Git, GitHub, Selenium, BeautifulSoup
 
----
-
-### ⚙️ Data Engineering
-
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge\&logo=apache-airflow\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)
-
-ETL · Data Warehousing · Apache Airflow · PySpark · SSIS · dbt · Data Pipelines · Incremental Loading · SCD
 
 ---
 
-### 🗄️ Databases
+## 🌟 Featured Projects
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)
+### 🩺 OncoDerma — AI-Powered Skin Lesion Classification
 
-SQL · SQL Server · MySQL · Oracle SQL
+An AI-powered application for skin lesion image classification and educational support.
 
----
+- Developed binary benign/malignant and eight-class lesion classification models using **EfficientNetB6**.
+- Worked with 24,930 dermoscopic images from ISIC 2019 and HAM10000.
+- Applied class weighting, data augmentation, duplicate detection, and label quality checks.
+- Integrated model predictions into a **Streamlit** application with an LLM-powered educational assistant.
 
-### 🚀 MLOps & Deployment
+**Tech Stack:** Python, TensorFlow, Keras, EfficientNetB6, Computer Vision, Streamlit, LLMs
 
-MLflow · Flask · Streamlit · Gradio · Docker
+[View Repository](https://github.com/beshoy-shohdy/skin_cancer_sic)
 
-### 🌐 Web Scraping
+### 📊 Adult Income Classification
 
-Requests · BeautifulSoup · Selenium
+An end-to-end machine learning project predicting income categories using demographic and employment-related data.
 
-### 🔧 Tools
+- Built a preprocessing pipeline including data cleaning, categorical feature engineering, Yeo-Johnson transformation, and one-hot encoding.
+- Compared Random Forest, PCA-based Random Forest, and XGBoost.
+- Used stratified five-fold cross-validation for model evaluation.
+- Achieved **85% test accuracy** and approximately **0.92 ROC-AUC** with XGBoost.
 
-Git · GitHub · Jupyter Notebook · VS Code
+**Tech Stack:** Python, Pandas, Scikit-learn, XGBoost, Machine Learning
 
----
-
-# 🚀 Featured Projects
-
-### 🚢 Titanic Survival Prediction
-
-Machine Learning project predicting passenger survival using demographic and ticket-related features.
-
-**Highlights:**
-
-* Data preprocessing and missing-value handling
-* Exploratory Data Analysis
-* Feature scaling with StandardScaler
-* Compared Logistic Regression, Decision Tree, KNN, and SVM
-* **SVM achieved 82.8% accuracy**
-* Evaluated models using Confusion Matrix and ROC Curve
-
-**Tech:** Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn
-
----
-
-### 🎬 Movie Data Analysis & Machine Learning
-
-Data Science project analyzing **5,000+ movie records** and applying supervised and unsupervised learning techniques.
-
-**Highlights:**
-
-* Data cleaning and integration
-* Exploratory Data Analysis
-* Linear Regression
-* Decision Tree Regression
-* K-Means Clustering
-* Model evaluation using MSE and R²
-
-**Tech:** Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn
-
----
+[View Repository](https://github.com/beshoy-shohdy/Adult_Income_Classification)
 
 ### 🛒 Food Price Monitoring & Analytics Pipeline
 
-End-to-end data pipeline for collecting and monitoring food prices from **Amazon Egypt and Noon**.
+An automated data engineering pipeline for collecting and analyzing online product prices.
 
-**Highlights:**
+- Collected more than 13,000 product records from Amazon Egypt and Noon.
+- Automated data collection using Selenium and BeautifulSoup.
+- Orchestrated workflows with Apache Airflow and Docker.
+- Stored raw data in Azure Data Lake Storage Gen2.
+- Built analytical datasets using dbt, SQL, and Medallion Architecture.
 
-* Automated web scraping
-* ETL and data transformation
-* Medallion Architecture
-* Azure Data Lake
-* Apache Airflow orchestration
-* Docker containerization
-* dbt transformations
-* Polars-based data processing
+**Tech Stack:** Python, Selenium, BeautifulSoup, Apache Airflow, Docker, Azure Data Lake, dbt, SQL
 
-**Tech:** Python · Selenium · BeautifulSoup · Polars · Airflow · Docker · Azure Data Lake · dbt · SQL
+### 📚 Bookstore Data Warehouse & ETL Pipeline
 
----
+A dimensional data warehouse designed to support analytical reporting and historical data analysis.
 
-### 👥 HR Analytics Dashboard
+- Designed a Star Schema data warehouse.
+- Developed ETL workflows using SQL Server Integration Services (SSIS).
+- Implemented surrogate keys and Slowly Changing Dimension Type 2 (SCD Type 2).
+- Applied watermark-based incremental loading.
 
-Interactive Power BI dashboard for analyzing workforce, payroll, and employee performance.
-
-**Highlights:**
-
-* Star Schema data modeling
-* Fact and dimension tables
-* DAX measures
-* KPI cards
-* Workforce analysis
-* Payroll analysis
-* Performance analysis
-* Year-over-year comparisons
-
-**Tech:** Power BI · DAX · Power Query · Star Schema · Data Modeling
+**Tech Stack:** SQL Server, SSIS, ETL, Data Warehousing, Dimensional Modeling
 
 ---
 
-### 📚 Bookstore Data Warehouse & ETL
+## 🎓 Experience & Training
 
-End-to-end Data Warehouse project transforming a bookstore OLTP database into an analytics-ready Star Schema.
+**AI Engineering Trainee — Samsung Innovation Campus**
+*August 2026 – November 2026*
 
-**Highlights:**
+- Completed hands-on training across machine learning, deep learning, computer vision, NLP, and Generative AI.
+- Worked through 27 practical tasks and three capstone projects.
+- Gained experience with TensorFlow, Scikit-learn, LLMs, RAG, MLflow, and AI application deployment.
 
-* Fact and dimension modeling
-* Surrogate keys
-* SCD Type 2
-* Bridge table for many-to-many relationships
-* SSIS ETL pipeline
-* Lookup transformations
-* Incremental loading using a watermark table
+**Data Engineering Trainee — Digital Egypt Pioneers Initiative (DEPI), MCIT**
+*November 2025 – July 2026*
 
-**Tech:** SQL Server · SSIS · Data Warehousing · ETL · Star Schema
+- Developed ETL workflows using Python, SQL, PySpark, and SSIS.
+- Studied data warehousing, dimensional modeling, and incremental loading.
+- Explored Apache Airflow, automated data collection, and Azure Data Lake Storage.
 
----
+**Competitive Programming Trainee — Ain Shams University ACM Training**
+*October 2024 – May 2025*
 
-# 💼 Experience
-
-### Samsung Innovation Campus
-
-**AI Engineering Trainee | Aug 2026 – Present**
-
-Developing practical skills in:
-
-Machine Learning · Deep Learning · NLP · Computer Vision · LLMs · RAG · Fine-tuning · MLflow · Model Deployment · Prompt Engineering · Agentic AI
+- Practiced problem-solving using C++.
+- Studied data structures, algorithms, graph theory, number theory, and dynamic programming.
 
 ---
 
-### Digital Egypt Pioneers Initiative — DEPI
+## 🎓 Education
 
-**Data Engineering Trainee | Nov 2025 – Jul 2026**
-
-Worked with:
-
-Python · SQL · PySpark · Apache Airflow · ETL · Data Warehousing · SSIS · SQL Server · Web Scraping
+**Bachelor's Degree in Computer Science**
+Ain Shams University — Faculty of Computer and Information Sciences
+Expected Graduation: 2028 | CGPA: 3.5 / 4.0
 
 ---
 
-### ACM ASCIS
+## 📜 Certifications
 
-**Training | Oct 2024 – May 2025**
-
-Focused on:
-
-C++ · Data Structures · Algorithms · Competitive Programming · Problem Solving
+- AI & Data Science — Microsoft Data Engineer Job Profile, Digital Egypt Pioneers Initiative (2026).
+- AI Engineering Training — Samsung Innovation Campus (2026).
 
 ---
 
-# 📜 Certification
+## 📫 Connect With Me
 
-**DECI Level Two**
-Ministry of Communications and Information Technology — MCIT
+I'm always interested in learning, collaborating, and working on projects related to AI, Machine Learning, and Data Engineering.
 
----
-
-# 📈 Currently Learning
-
-* Advanced Machine Learning
-* Deep Learning
-* NLP & LLM Applications
-* Retrieval-Augmented Generation
-* MLOps
-* AI Agents
-* Data Engineering
-* Model Deployment
+- **LinkedIn:** [linkedin.com/in/beshoy-shohdy-2497b9282](https://linkedin.com/in/beshoy-shohdy-2497b9282)
+- **GitHub:** [github.com/beshoy-shohdy](https://github.com/beshoy-shohdy)
+- **Kaggle:** [kaggle.com/beshoyshohdy](https://kaggle.com/beshoyshohdy)
+- **Portfolio:** [beshoy-shohdy.github.io](https://beshoy-shohdy.github.io)
+- **Email:** [beshoyshohdy123@gmail.com](mailto\:beshoyshohdy123@gmail.com)
 
 ---
 
-# 🤝 Let's Connect
-
-I'm always interested in connecting with people working in **AI, Machine Learning, Data Science, and Data Engineering**.
-
-### 🌐 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Beshoy%20Shohdy-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/beshoy-shohdy-2497b9282/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Beshoy%20Shohdy-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/beshoy-shohdy)
-
-📧 **Email:** [beshoyshohdy123@gmail.com](mailto:beshoyshohdy123@gmail.com)
-
----
-
-### 💡 *Building with data. Learning with AI. Engineering intelligent solutions.*
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
