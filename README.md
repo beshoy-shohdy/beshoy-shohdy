@@ -14,7 +14,7 @@ Currently focused on expanding my expertise in **AI Engineering, LLM application
 
 - **Machine Learning & Deep Learning:** Predictive modeling, classification, feature engineering, neural networks, and transfer learning.
 - **Computer Vision:** Image classification, CNNs, and medical imaging applications.
-- **Generative AI & NLP:** LLM integration, RAG, embeddings, prompt engineering, and fine-tuning.
+- **Generative AI & NLP:** LLM integration, embeddings, prompt engineering, and fine-tuning.
 - **Data Engineering:** ETL pipelines, data warehousing, distributed processing, and workflow orchestration.
 - **MLOps & Deployment:** Experiment tracking, model serving, and deploying machine learning applications.
 
